@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Doctor Appointment</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    background: linear-gradient(135deg,#36d1dc,#5b86e5);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.form-box{
+    background:white;
+    padding:40px;
+    width:350px;
+    border-radius:10px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#333;
+}
+
+input,select{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:5px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#5b86e5;
+    border:none;
+    color:white;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3d6cd3;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2>Doctor Appointment</h2>
+
+<form action="/appointment" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Email" required>
+
+<select name="doctor" required>
+<option value="">Select Doctor</option>
+<option>Dr. Sharma</option>
+<option>Dr. Patel</option>
+<option>Dr. Singh</option>
+</select>
+
+<input type="date" name="date" required>
+
+<button type="submit">Book Appointment</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
